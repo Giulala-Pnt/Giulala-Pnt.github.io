@@ -1,6 +1,6 @@
 body {
     background-image: url('../immagine_backgraund.PNG');
-    background-size: cover;       
+    background-size: center;
     background-position: center;  
     background-attachment: fixed; 
     background-repeat: no-repeat;
